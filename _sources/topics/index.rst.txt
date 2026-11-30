@@ -9,6 +9,9 @@
 :author: Paul Seelig & phi ARCHITECT
 :year: 2026
 :excerpt: 55 foundational geometric constructions across 353 manuscript folios synthesized into a synchronized 3-track Book Codex.
+:kicker: 3-Track Book Codex · F.1–F.55 · 353 Manuscript Folios
+:description: Explore all 55 foundational topics organized across three synchronized tracks: Synthesis (formal enunciations, constructive signatures.
+:card_image: topics/f-01/f-01.svg
 
 .. _topics:
 

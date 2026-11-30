@@ -17,37 +17,12 @@ Geometric Fundamentals
 Codex & Computational Workbooks
 -------------------------------
 
-.. container:: home-book-hero
+.. card:: topics/index
+   :layout: hero
+   :highlights: F.1 (Albert's Parabola) <topics/f-01/index>, Using This Edition <usage/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: topics/f-01/f-01.svg
-         :alt: F.1 Albert's Parabola Interactive Construction Diagram
-         :target: topics/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: 3-Track Book Codex · F.1–F.55 · 353 Manuscript Folios
-
-      **Fundamentals of Constructive Geometry** — Explore all 55 foundational topics organized across three synchronized tracks: *Synthesis* (formal enunciations, constructive signatures, and calibrated SVG diagrams), *Folios* (high-resolution scans ``0001.jpg``–``0353.jpg`` with diplomatic transcriptions), and *Code* (executable ``geometor.model`` scripts).
-
-      .. container:: home-actions
-
-         * :doc:`Browse Topics F.1–F.55 → <topics/index>`
-         * :doc:`Start at F.1 (Albert's Parabola) → <topics/f-01/index>`
-         * :doc:`Using This Edition → <usage/index>`
-
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: OpenDocument Workbooks · 59 Worksheets · Canonical (5, 6, 7) Triangle
-
-      **Computational Spreadsheets & Barycentric Workbooks** — Inspect Fred Seelig's *Triangles and Circles.ods* and companion workbooks verifying homogeneous barycentric coordinates, Conway triangle notation, coaxial circles, and harmonic divisions on the canonical :math:`(a, b, c) = (5, 6, 7)` reference triangle.
-
-      .. container:: home-actions
-
-         * :doc:`Explore All 59 Worksheets → <spreadsheets/index>`
+.. card:: spreadsheets/index
+   :layout: hero
 
 Key Features
 ------------

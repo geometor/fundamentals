@@ -1,6 +1,8 @@
 :navigation: header
 :order: 25
 :nav_title: Spreadsheets
+:kicker: OpenDocument Workbooks · 59 Worksheets · Canonical (5, 6, 7) Triangle
+:description: Inspect Fred Seelig's Triangles and Circles.ods and companion workbooks verifying homogeneous barycentric coordinates, Conway triangle notation, coaxial circles.
 
 .. _spreadsheets:
 
