@@ -57,7 +57,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Fred W. Seelig, John Horton Conway, Clark Kimberling, Nathan Altshiller-Court, Paul Yiu, and C. Stanley Ogilvy
-      * :doc:`Bibliography <bibliography>` — Archival notebooks, OpenDocument workbooks, and classical geometry references
+      * :doc:`Bibliography </bibliography/index>` — Archival notebooks, OpenDocument workbooks, and classical geometry references
       * :doc:`Glossary <glossary>` — Definitions of barycentric coordinates, harmonic conjugates, coaxial pencils, and invariants
 
    .. container:: home-col
@@ -78,7 +78,7 @@ Reference & Project
    usage/index
    glossary
    people/index
-   bibliography
+   bibliography/index
    log/index
    modules/index
    todos/index

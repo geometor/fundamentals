@@ -28,47 +28,387 @@
         "about-fundamentals"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/abramowitzstegun1964": {
+      "id": "bibliography/abramowitzstegun1964",
+      "docname": "bibliography/abramowitzstegun1964",
+      "type": "reference",
+      "title": "AbramowitzStegun1964",
+      "url": "https://geometor.github.io/fundamentals/bibliography/abramowitzstegun1964.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Abramowitz, Milton, and Irene A. Stegun, eds. Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables. NBS Applied Mathematics Series 55, 1964 (p. 299).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "AbramowitzStegun1964",
+      "facets": {
+        "year": "1964",
+        "year_sort": 1964,
+        "year_display": "1964"
+      },
+      "bib": {
+        "citation_key": "abramowitzstegun1964"
+      },
+      "labels": [
+        "cite-abramowitzstegun1964",
+        "abramowitzstegun1964"
+      ]
+    },
+    "bibliography/altshillercourt2007": {
+      "id": "bibliography/altshillercourt2007",
+      "docname": "bibliography/altshillercourt2007",
+      "type": "reference",
+      "title": "AltshillerCourt2007",
+      "url": "https://geometor.github.io/fundamentals/bibliography/altshillercourt2007.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Altshiller-Court, Nathan. College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle, 2nd ed. Barnes & Noble, 1952 (Dover reprint, 2007).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "AltshillerCourt2007",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "edition_year": "2007"
+      },
+      "bib": {
+        "citation_key": "altshillercourt2007"
+      },
+      "labels": [
+        "cite-altshillercourt2007",
+        "altshillercourt2007"
+      ]
+    },
+    "bibliography/baloglouhelfgott2008": {
+      "id": "bibliography/baloglouhelfgott2008",
+      "docname": "bibliography/baloglouhelfgott2008",
+      "type": "reference",
+      "title": "BaloglouHelfgott2008",
+      "url": "https://geometor.github.io/fundamentals/bibliography/baloglouhelfgott2008.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Baloglou, George, and Michel Helfgott. ‘Angles, Area, and Perimeter Caught in a Cubic.’ Forum Geometricorum 8 (2008): 13–25.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "BaloglouHelfgott2008",
+      "facets": {
+        "year": "2008",
+        "year_sort": 2008,
+        "year_display": "2008"
+      },
+      "bib": {
+        "citation_key": "baloglouhelfgott2008"
+      },
+      "labels": [
+        "cite-baloglouhelfgott2008",
+        "baloglouhelfgott2008"
+      ]
+    },
+    "bibliography/coxetergreitzer1967": {
+      "id": "bibliography/coxetergreitzer1967",
+      "docname": "bibliography/coxetergreitzer1967",
+      "type": "reference",
+      "title": "CoxeterGreitzer1967",
+      "url": "https://geometor.github.io/fundamentals/bibliography/coxetergreitzer1967.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Coxeter, H. S. M., and S. L. Greitzer. Geometry Revisited. Mathematical Association of America, New Mathematical Library #19, 1967.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "CoxeterGreitzer1967",
+      "facets": {
+        "year": "1967",
+        "year_sort": 1967,
+        "year_display": "1967"
+      },
+      "bib": {
+        "citation_key": "coxetergreitzer1967"
+      },
+      "labels": [
+        "cite-coxetergreitzer1967",
+        "coxetergreitzer1967"
+      ]
+    },
+    "bibliography/dorrie1965": {
+      "id": "bibliography/dorrie1965",
+      "docname": "bibliography/dorrie1965",
+      "type": "reference",
+      "title": "Dorrie1965",
+      "url": "https://geometor.github.io/fundamentals/bibliography/dorrie1965.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Dörrie, Heinrich. 100 Great Problems of Elementary Mathematics: Their History and Solution. Dover Publications, 1965 (Problem #32, Circles of Apollonius, pp. 154–160).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Dorrie1965",
+      "facets": {
+        "year": "1965",
+        "year_sort": 1965,
+        "year_display": "1965"
+      },
+      "bib": {
+        "citation_key": "dorrie1965"
+      },
+      "labels": [
+        "cite-dorrie1965",
+        "dorrie1965"
+      ]
+    },
+    "bibliography/euclidelements": {
+      "id": "bibliography/euclidelements",
+      "docname": "bibliography/euclidelements",
+      "type": "reference",
+      "title": "EuclidElements",
+      "url": "https://geometor.github.io/fundamentals/bibliography/euclidelements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Euclid. The Thirteen Books of Euclid’s Elements, translated with introduction and commentary by Sir Thomas L. Heath, 2nd ed. Cambridge University Press, 1926 (Dover reprint, 1956).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1956",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclidelements"
+      },
+      "labels": [
+        "cite-euclidelements",
+        "euclidelements"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/fundamentals/bibliography.html",
+      "url": "https://geometor.github.io/fundamentals/bibliography/",
       "kicker": "GEOMETOR • fundamentals",
-      "description": "Primary sources, classical treatises, and modern triangle geometry monographs cited across the Fundamentals codex.",
-      "description_source": "fallback",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-abramowitzstegun1964",
-        "abramowitzstegun1964",
-        "cite-altshillercourt2007",
-        "altshillercourt2007",
-        "cite-baloglouhelfgott2008",
-        "baloglouhelfgott2008",
-        "cite-coxetergreitzer1967",
-        "coxetergreitzer1967",
-        "cite-dorrie1965",
-        "dorrie1965",
-        "cite-euclidelements",
-        "euclidelements",
+        "bibliography"
+      ]
+    },
+    "bibliography/johnson1929": {
+      "id": "bibliography/johnson1929",
+      "docname": "bibliography/johnson1929",
+      "type": "reference",
+      "title": "Johnson1929",
+      "url": "https://geometor.github.io/fundamentals/bibliography/johnson1929.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Johnson, Roger A. Modern Geometry: An Elementary Treatise on the Geometry of the Triangle and the Circle. Houghton Mifflin, 1929 (Dover reprint as Advanced Euclidean Geometry, 1960).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Johnson1929",
+      "facets": {
+        "year": "1929",
+        "year_sort": 1929,
+        "year_display": "1929",
+        "edition_year": "1960"
+      },
+      "bib": {
+        "citation_key": "johnson1929"
+      },
+      "labels": [
         "cite-johnson1929",
-        "johnson1929",
+        "johnson1929"
+      ]
+    },
+    "bibliography/kimberling1998": {
+      "id": "bibliography/kimberling1998",
+      "docname": "bibliography/kimberling1998",
+      "type": "reference",
+      "title": "Kimberling1998",
+      "url": "https://geometor.github.io/fundamentals/bibliography/kimberling1998.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Kimberling, Clark. ‘Triangle Centers and Central Triangles.’ Congressus Numerantium 129 (1998): 1–295; and Encyclopedia of Triangle Centers (ETC).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Kimberling1998",
+      "facets": {
+        "year": "1998",
+        "year_sort": 1998,
+        "year_display": "1998"
+      },
+      "bib": {
+        "citation_key": "kimberling1998"
+      },
+      "labels": [
         "cite-kimberling1998",
-        "kimberling1998",
+        "kimberling1998"
+      ]
+    },
+    "bibliography/mitchell2005": {
+      "id": "bibliography/mitchell2005",
+      "docname": "bibliography/mitchell2005",
+      "type": "reference",
+      "title": "Mitchell2005",
+      "url": "https://geometor.github.io/fundamentals/bibliography/mitchell2005.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Mitchell, Douglas W. ‘A Heron-Type Formula for the Reciprocal Area of a Triangle.’ The Mathematical Gazette 89 (Nov. 2005): 494.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Mitchell2005",
+      "facets": {
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE",
+        "edition_year": "2005"
+      },
+      "bib": {
+        "citation_key": "mitchell2005"
+      },
+      "labels": [
         "cite-mitchell2005",
-        "mitchell2005",
+        "mitchell2005"
+      ]
+    },
+    "bibliography/ogilvy1969": {
+      "id": "bibliography/ogilvy1969",
+      "docname": "bibliography/ogilvy1969",
+      "type": "reference",
+      "title": "Ogilvy1969",
+      "url": "https://geometor.github.io/fundamentals/bibliography/ogilvy1969.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Ogilvy, C. Stanley. Excursions in Geometry. Oxford University Press, 1969 (Dover reprint, 1990).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Ogilvy1969",
+      "facets": {
+        "year": "1969",
+        "year_sort": 1969,
+        "year_display": "1969",
+        "edition_year": "1990"
+      },
+      "bib": {
+        "citation_key": "ogilvy1969"
+      },
+      "labels": [
         "cite-ogilvy1969",
-        "ogilvy1969",
+        "ogilvy1969"
+      ]
+    },
+    "bibliography/posamentier2002": {
+      "id": "bibliography/posamentier2002",
+      "docname": "bibliography/posamentier2002",
+      "type": "reference",
+      "title": "Posamentier2002",
+      "url": "https://geometor.github.io/fundamentals/bibliography/posamentier2002.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Posamentier, Alfred S. Advanced Euclidean Geometry: Excursions for Students and Teachers. Key College Publishing, 2002.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Posamentier2002",
+      "facets": {
+        "year": "2002",
+        "year_sort": 2002,
+        "year_display": "2002"
+      },
+      "bib": {
+        "citation_key": "posamentier2002"
+      },
+      "labels": [
         "cite-posamentier2002",
-        "posamentier2002",
+        "posamentier2002"
+      ]
+    },
+    "bibliography/seelignotebooks": {
+      "id": "bibliography/seelignotebooks",
+      "docname": "bibliography/seelignotebooks",
+      "type": "reference",
+      "title": "SeeligNotebooks",
+      "url": "https://geometor.github.io/fundamentals/bibliography/seelignotebooks.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Seelig, Fred W. Geometrical Notebooks: 55 Studies in Constructive, Projective, and Algebraic Triangle Geometry (353 manuscript folios, 2011–2015). GEOMETOR Fundamentals Archive.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "SeeligNotebooks",
+      "facets": {
+        "year": "2011",
+        "year_sort": 2011,
+        "year_display": "2011",
+        "edition_year": "2015"
+      },
+      "bib": {
+        "citation_key": "seelignotebooks"
+      },
+      "labels": [
         "cite-seelignotebooks",
-        "seelignotebooks",
+        "seelignotebooks"
+      ]
+    },
+    "bibliography/seeligspreadsheets": {
+      "id": "bibliography/seeligspreadsheets",
+      "docname": "bibliography/seeligspreadsheets",
+      "type": "reference",
+      "title": "SeeligSpreadsheets",
+      "url": "https://geometor.github.io/fundamentals/bibliography/seeligspreadsheets.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Seelig, Fred W. Triangles and Circles (OpenDocument Workbook, 59 worksheets) and Circumcircle-Circumcenter studies. GEOMETOR Fundamentals Archive.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "SeeligSpreadsheets",
+      "bib": {
+        "citation_key": "seeligspreadsheets"
+      },
+      "labels": [
         "cite-seeligspreadsheets",
-        "seeligspreadsheets",
+        "seeligspreadsheets"
+      ]
+    },
+    "bibliography/wells1991": {
+      "id": "bibliography/wells1991",
+      "docname": "bibliography/wells1991",
+      "type": "reference",
+      "title": "Wells1991",
+      "url": "https://geometor.github.io/fundamentals/bibliography/wells1991.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Wells, David. The Penguin Dictionary of Curious and Interesting Geometry. Penguin Books, 1991 (p. 75).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Wells1991",
+      "facets": {
+        "year": "1991",
+        "year_sort": 1991,
+        "year_display": "1991"
+      },
+      "bib": {
+        "citation_key": "wells1991"
+      },
+      "labels": [
         "cite-wells1991",
-        "wells1991",
+        "wells1991"
+      ]
+    },
+    "bibliography/yiu2001": {
+      "id": "bibliography/yiu2001",
+      "docname": "bibliography/yiu2001",
+      "type": "reference",
+      "title": "Yiu2001",
+      "url": "https://geometor.github.io/fundamentals/bibliography/yiu2001.html",
+      "kicker": "GEOMETOR • fundamentals",
+      "description": "Yiu, Paul. Introduction to the Geometry of the Triangle. Department of Mathematics, Florida Atlantic University, 2001 (rev. 2013).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
+      "image_alt": "Yiu2001",
+      "facets": {
+        "year": "2001",
+        "year_sort": 2001,
+        "year_display": "2001",
+        "edition_year": "2013"
+      },
+      "bib": {
+        "citation_key": "yiu2001"
+      },
+      "labels": [
         "cite-yiu2001",
         "yiu2001"
       ]
@@ -4011,37 +4351,37 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-fundamentals": "about/index",
-    "bibliography": "bibliography",
-    "cite-abramowitzstegun1964": "bibliography",
-    "abramowitzstegun1964": "bibliography",
-    "cite-altshillercourt2007": "bibliography",
-    "altshillercourt2007": "bibliography",
-    "cite-baloglouhelfgott2008": "bibliography",
-    "baloglouhelfgott2008": "bibliography",
-    "cite-coxetergreitzer1967": "bibliography",
-    "coxetergreitzer1967": "bibliography",
-    "cite-dorrie1965": "bibliography",
-    "dorrie1965": "bibliography",
-    "cite-euclidelements": "bibliography",
-    "euclidelements": "bibliography",
-    "cite-johnson1929": "bibliography",
-    "johnson1929": "bibliography",
-    "cite-kimberling1998": "bibliography",
-    "kimberling1998": "bibliography",
-    "cite-mitchell2005": "bibliography",
-    "mitchell2005": "bibliography",
-    "cite-ogilvy1969": "bibliography",
-    "ogilvy1969": "bibliography",
-    "cite-posamentier2002": "bibliography",
-    "posamentier2002": "bibliography",
-    "cite-seelignotebooks": "bibliography",
-    "seelignotebooks": "bibliography",
-    "cite-seeligspreadsheets": "bibliography",
-    "seeligspreadsheets": "bibliography",
-    "cite-wells1991": "bibliography",
-    "wells1991": "bibliography",
-    "cite-yiu2001": "bibliography",
-    "yiu2001": "bibliography",
+    "cite-abramowitzstegun1964": "bibliography/abramowitzstegun1964",
+    "abramowitzstegun1964": "bibliography/abramowitzstegun1964",
+    "cite-altshillercourt2007": "bibliography/altshillercourt2007",
+    "altshillercourt2007": "bibliography/altshillercourt2007",
+    "cite-baloglouhelfgott2008": "bibliography/baloglouhelfgott2008",
+    "baloglouhelfgott2008": "bibliography/baloglouhelfgott2008",
+    "cite-coxetergreitzer1967": "bibliography/coxetergreitzer1967",
+    "coxetergreitzer1967": "bibliography/coxetergreitzer1967",
+    "cite-dorrie1965": "bibliography/dorrie1965",
+    "dorrie1965": "bibliography/dorrie1965",
+    "cite-euclidelements": "bibliography/euclidelements",
+    "euclidelements": "bibliography/euclidelements",
+    "bibliography": "bibliography/index",
+    "cite-johnson1929": "bibliography/johnson1929",
+    "johnson1929": "bibliography/johnson1929",
+    "cite-kimberling1998": "bibliography/kimberling1998",
+    "kimberling1998": "bibliography/kimberling1998",
+    "cite-mitchell2005": "bibliography/mitchell2005",
+    "mitchell2005": "bibliography/mitchell2005",
+    "cite-ogilvy1969": "bibliography/ogilvy1969",
+    "ogilvy1969": "bibliography/ogilvy1969",
+    "cite-posamentier2002": "bibliography/posamentier2002",
+    "posamentier2002": "bibliography/posamentier2002",
+    "cite-seelignotebooks": "bibliography/seelignotebooks",
+    "seelignotebooks": "bibliography/seelignotebooks",
+    "cite-seeligspreadsheets": "bibliography/seeligspreadsheets",
+    "seeligspreadsheets": "bibliography/seeligspreadsheets",
+    "cite-wells1991": "bibliography/wells1991",
+    "wells1991": "bibliography/wells1991",
+    "cite-yiu2001": "bibliography/yiu2001",
+    "yiu2001": "bibliography/yiu2001",
     "connect": "connect",
     "glossary": "glossary",
     "x(1)": "glossary",
