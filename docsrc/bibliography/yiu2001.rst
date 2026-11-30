@@ -1,0 +1,17 @@
+:type: reference
+:year: 2001
+:edition_year: 2013
+:citation_key: yiu2001
+:description: Yiu, Paul. Introduction to the Geometry of the Triangle. Department of Mathematics, Florida Atlantic University, 2001 (rev. 2013).
+
+.. _cite-Yiu2001:
+.. _Yiu2001:
+
+Yiu2001
+=======
+
+Yiu, Paul. *Introduction to the Geometry of the Triangle*. Department of Mathematics, Florida Atlantic University, 2001 (rev. 2013).
+
+.. citation-formats::
+
+.. backlinks::
