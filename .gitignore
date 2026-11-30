@@ -14,3 +14,4 @@ __pycache__
 tags
 docsrc/modules/api/
 docs/
+docsrc/_static/social/*.png.sha
