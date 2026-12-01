@@ -145,7 +145,7 @@ Folio 0244 (Page 6 of 18): Regular Pentadecagon E_15 Derivation (2-006, FWS 4/20
 
 **Diplomatic Transcription — Folio 0244** (``0244.jpg``, Sheet 6 of 18):
 
-Computes :math:`E_{15} = 2\sin 12^\circ \approx 0.415823` using :math:`12^\circ = 30^\circ - 18^\circ` and Euclid IV.16.
+Computes :math:`E_{15} = 2\sin 12^\circ \approx 0.415823` using :math:`12^\circ = 30^\circ - 18^\circ` and :ref:`Euclid IV.16 <euclid:iv.16>`.
 
 .. math::
 
@@ -270,7 +270,7 @@ Folio 0249 (Page 11 of 18): Inscribed Pentagon & Decagon Geometry (002)
 
 **Diplomatic Transcription — Folio 0249** (``0249.jpg``, Sheet 11 of 18):
 
-Shows Ptolemy's / Euclid XIII.10 relation :math:`E_5^2 = R^2 + E_{10}^2` inside the unit circle.
+Shows Ptolemy's / :ref:`Euclid XIII.10 <euclid:xiii.10>` relation :math:`E_5^2 = R^2 + E_{10}^2` inside the unit circle.
 
 .. math::
 

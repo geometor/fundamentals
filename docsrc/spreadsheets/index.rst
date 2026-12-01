@@ -2477,7 +2477,7 @@ computed values.
         - —
         - —
         - —
-      * - Euclid, Book III, Prop. 32
+      * - :ref:`Euclid, Book III, Prop. 32 <euclid:iii.32>`
         - —
         - —
         - —

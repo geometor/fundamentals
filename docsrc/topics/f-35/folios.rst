@@ -5,8 +5,8 @@ F.35 Obtuse and Acute Triangles — Folios
 Archival manuscript scans and diplomatic transcriptions from :person:`seelig`'s
 notebooks for **F.35 (Obtuse and Acute Triangles)** (:cite:`SeeligNotebooks`).
 
-Folio 0225 (Page 1 of 7): Euclid's Concept of Excess (II.12) & Deficit (II.13)
-------------------------------------------------------------------------------
+Folio 0225 (Page 1 of 7): Euclid's Concept of Excess (:ref:`II.12 <euclid:ii.12>`) & Deficit (:ref:`II.13 <euclid:ii.13>`)
+--------------------------------------------------------------------------------------------------------------------------
 
 .. folio:: 0225
 
@@ -95,7 +95,7 @@ Folio 0228 (Page 4 of 7): Acute (5, 6, 7) Triangle Deficit Analysis
 
 **Diplomatic Transcription — Folio 0228** (``0228.jpg``, Sheet 4 of 7):
 
-Applies Euclid II.13 to :math:`(5,6,7)`, finding interior projection :math:`x = 1`, altitude :math:`h = 2\sqrt{6}`, and segment ratio :math:`r/r' = 28/9`.
+Applies :ref:`Euclid II.13 <euclid:ii.13>` to :math:`(5,6,7)`, finding interior projection :math:`x = 1`, altitude :math:`h = 2\sqrt{6}`, and segment ratio :math:`r/r' = 28/9`.
 
 .. math::
 
@@ -170,7 +170,7 @@ Folio 0231 (Page 7 of 7): Median Theorem from Excess & Deficit
 
 **Diplomatic Transcription — Folio 0231** (``0231.jpg``, Sheet 7 of 7):
 
-Adds Euclid II.12 and II.13 on the two halves of a bisected base :math:`E` to prove Apollonius's median formula :math:`D^2 = \frac{U^2+V^2}{2} - (E/2)^2`.
+Adds :ref:`Euclid II.12 <euclid:ii.12>` and :ref:`II.13 <euclid:ii.13>` on the two halves of a bisected base :math:`E` to prove Apollonius's median formula :math:`D^2 = \frac{U^2+V^2}{2} - (E/2)^2`.
 
 .. math::
 
