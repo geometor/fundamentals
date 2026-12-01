@@ -180,8 +180,8 @@ Writes :math:`\alpha = \cos^{-1}\left(\frac{r_1^2+r_2^2-d^2}{2r_1r_2}\right)` re
 
    Archival scan ``0146.jpg`` from Fred W. Seelig's notebook dossier on **F.25 Harmonic Conjugates** (Page 7 of 28). Companion OpenDocument worksheet(s): ``Harmonic Conjugates``, ``HC Tables``, ``Apollonian Circles``, ``Coaxial Circles``. Classical Euclidean foundations: :ref:`III.36`, :ref:`VI.3`.
 
-Folio 0147 (Page 8 of 28): Harmonic Conjugates Master Summary (citing Euclid VI.3, Heath p. 198)
-------------------------------------------------------------------------------------------------
+Folio 0147 (Page 8 of 28): Harmonic Conjugates Master Summary (citing :ref:`Euclid VI.3 <euclid:vi.3>`, Heath p. 198)
+---------------------------------------------------------------------------------------------------------------------
 
 .. folio:: 0147
 

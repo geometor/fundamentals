@@ -130,8 +130,8 @@ Completes the proof of :math:`x = r/\gamma` and tests :math:`\gamma = 2, r = 1 \
 
    Archival scan ``0187.jpg`` from Fred W. Seelig's notebook dossier on **F.27 Harmonic Mean** (Page 5 of 19). Companion OpenDocument worksheet(s): ``Harmonic Conjugates``, ``HC Tables``. Classical Euclidean foundations: :ref:`VI.3`, :ref:`VI.8`, :ref:`VI.13`.
 
-Folio 0188 (Page 6 of 19): Harmonic Progression Proof via Euclid VI.3 (Heath p. 198)
-------------------------------------------------------------------------------------
+Folio 0188 (Page 6 of 19): Harmonic Progression Proof via :ref:`Euclid VI.3 <euclid:vi.3>` (Heath p. 198)
+---------------------------------------------------------------------------------------------------------
 
 .. folio:: 0188
 
@@ -255,8 +255,8 @@ Works :math:`AC=4, CB=2, BD=6 \implies CD = \operatorname{HM}(6,12) = 8`.
 
    Archival scan ``0192.jpg`` from Fred W. Seelig's notebook dossier on **F.27 Harmonic Mean** (Page 10 of 19). Companion OpenDocument worksheet(s): ``Harmonic Conjugates``, ``HC Tables``. Classical Euclidean foundations: :ref:`VI.3`, :ref:`VI.8`, :ref:`VI.13`.
 
-Folio 0193 (Page 11 of 19): Harmonic Progression with Euclid VI.3 Footnote (Partial Scan)
------------------------------------------------------------------------------------------
+Folio 0193 (Page 11 of 19): Harmonic Progression with :ref:`Euclid VI.3 <euclid:vi.3>` Footnote (Partial Scan)
+--------------------------------------------------------------------------------------------------------------
 
 .. folio:: 0193
 
@@ -280,8 +280,8 @@ Shows the first two lines of Footnote 1 on angle bisectors of :math:`\triangle A
 
    Archival scan ``0193.jpg`` from Fred W. Seelig's notebook dossier on **F.27 Harmonic Mean** (Page 11 of 19). Companion OpenDocument worksheet(s): ``Harmonic Conjugates``, ``HC Tables``. Classical Euclidean foundations: :ref:`VI.3`, :ref:`VI.8`, :ref:`VI.13`.
 
-Folio 0194 (Page 12 of 19): Harmonic Progression with Full Euclid VI.3 Footnote
--------------------------------------------------------------------------------
+Folio 0194 (Page 12 of 19): Harmonic Progression with Full :ref:`Euclid VI.3 <euclid:vi.3>` Footnote
+----------------------------------------------------------------------------------------------------
 
 .. folio:: 0194
 
@@ -295,7 +295,7 @@ Folio 0194 (Page 12 of 19): Harmonic Progression with Full Euclid VI.3 Footnote
 
 **Diplomatic Transcription — Folio 0194** (``0194.jpg``, Sheet 12 of 19):
 
-Uncropped scan showing all three lines of Footnote 1 citing *Elements* VI.3.
+Uncropped scan showing all three lines of Footnote 1 citing :ref:`Elements VI.3 <euclid:vi.3>`.
 
 .. math::
 

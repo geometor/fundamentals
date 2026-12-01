@@ -1,6 +1,7 @@
 """Sphinx configuration for GEOMETOR Fundamentals."""
 from __future__ import annotations
 
+import os
 from pathlib import Path
 import re
 import sys
@@ -33,6 +34,17 @@ setup_globals(org, org_name, repo, repo_name)  # noqa: F405
 site_title = "Geometric Fundamentals"
 project = site_title
 html_title = f"{site_title} • {org_name}"
+
+# Configure offline local intersphinx inventories across the GEOMETOR workspace
+intersphinx_mapping.pop("python", None)  # noqa: F405
+intersphinx_mapping.pop("sympy", None)  # noqa: F405
+for _sister in ("euclid", "elements", "wildberger", "etc", "pacioli", "pappus", "model", "explorer"):
+    _inv = _WORKSPACE_ROOT / _sister / "docs" / "objects.inv"
+    if _inv.is_file():
+        intersphinx_mapping[_sister] = (  # noqa: F405
+            f"https://geometor.github.io/{_sister}",
+            (os.fspath(_inv), None),
+        )
 
 html_theme = "foundation"
 html_static_path: list[str] = ["_static"]

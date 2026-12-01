@@ -76,7 +76,7 @@ topics of the Fundamentals codex.
 
    equilateral triangle
    equilateral
-      A regular three-sided polygon with equal sides a = b = c and interior angles of 60 degrees, constructed in Euclid's Proposition I.1.
+      A regular three-sided polygon with equal sides a = b = c and interior angles of 60 degrees, constructed in :ref:`Euclid's Proposition I.1 <euclid:i.1>`.
 
    Euler line
       The line passing through a non-equilateral triangle's orthocenter H, nine-point center N, centroid G, and circumcenter O, with HG : GN : NO = 4 : 1 : 2.
@@ -133,7 +133,7 @@ topics of the Fundamentals codex.
 
    isosceles triangle
    isosceles
-      A triangle with at least two equal sides and two equal base angles (Euclid I.5, Pons Asinorum).
+      A triangle with at least two equal sides and two equal base angles (:ref:`Euclid I.5 <euclid:i.5>`, Pons Asinorum).
 
    isotomic conjugate
    isotomic
@@ -204,7 +204,7 @@ topics of the Fundamentals codex.
 
    vesica piscis
    vesica
-      The lens-shaped intersection of two congruent circles each passing through the other's center, fundamental to Euclid I.1 and Gothic pointed arch tracery with height-to-width ratio sqrt(3).
+      The lens-shaped intersection of two congruent circles each passing through the other's center, fundamental to :ref:`Euclid I.1 <euclid:i.1>` and Gothic pointed arch tracery with height-to-width ratio sqrt(3).
 
 Kimberling Triangle Centers (ETC Index)
 ---------------------------------------

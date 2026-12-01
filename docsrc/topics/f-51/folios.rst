@@ -55,8 +55,8 @@ Expands :math:`(x+d)^2 + y^2 = k^2(x^2+y^2)` and completes the square to confirm
 
    Archival scan ``0323.jpg`` from Fred W. Seelig's notebook dossier on **F.51 Apollonian Circles and the Problem of Apollonius** (Page 2 of 9). Companion OpenDocument worksheet(s): ``Apollonian Circles``, ``Harmonic Conjugates``, ``Coaxial Circles``. Classical Euclidean foundations: :ref:`III.36`, :ref:`VI.3`.
 
-Folio 0324 (Page 3 of 9): Angle Bisector Proof via Euclid VI.3 (apollonian-003)
--------------------------------------------------------------------------------
+Folio 0324 (Page 3 of 9): Angle Bisector Proof via :ref:`Euclid VI.3 <euclid:vi.3>` (apollonian-003)
+-----------------------------------------------------------------------------------------------------
 
 .. folio:: 0324
 
