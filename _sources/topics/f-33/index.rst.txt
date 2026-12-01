@@ -34,7 +34,7 @@ F.33 Euclidean (m, n) Generators
 Mathematical Synthesis
 ----------------------
 
-This single-folio reference table (:cite:`SeeligNotebooks`) tabulates :person:`Euclid`'s parametric generators :math:`(m, n, m^2-n^2, 2mn, m^2+n^2)` (from *Elements* Book X, Lemma 1 to X.29) across 11 integer pairs for :math:`2 \le m \le 7`: from :math:`(m,n) = (2,1) \mapsto (3,4,5)` through :math:`(3,2)\mapsto(5,12,13)`, :math:`(4,1)\mapsto(15,8,17)`, :math:`(4,3)\mapsto(7,24,25)`, :math:`(5,2)\mapsto(21,20,29)`, :math:`(5,4)\mapsto(9,40,41)`, :math:`(6,1)\mapsto(35,12,37)`, :math:`(6,5)\mapsto(11,60,61)`, :math:`(7,2)\mapsto(45,28,53)`, :math:`(7,4)\mapsto(33,56,65)`, to :math:`(7,6)\mapsto(13,84,85)`.
+This single-folio reference table (:cite:`SeeligNotebooks`) tabulates :person:`Euclid`'s parametric generators :math:`(m, n, m^2-n^2, 2mn, m^2+n^2)` (from :ref:`Elements Book X, Lemma 1 to X.29 <euclid:x.29>`) across 11 integer pairs for :math:`2 \le m \le 7`: from :math:`(m,n) = (2,1) \mapsto (3,4,5)` through :math:`(3,2)\mapsto(5,12,13)`, :math:`(4,1)\mapsto(15,8,17)`, :math:`(4,3)\mapsto(7,24,25)`, :math:`(5,2)\mapsto(21,20,29)`, :math:`(5,4)\mapsto(9,40,41)`, :math:`(6,1)\mapsto(35,12,37)`, :math:`(6,5)\mapsto(11,60,61)`, :math:`(7,2)\mapsto(45,28,53)`, :math:`(7,4)\mapsto(33,56,65)`, to :math:`(7,6)\mapsto(13,84,85)`.
 
 Every row in Seelig's table omits common-factor pairs (such as :math:`(3,1)` or :math:`(4,2)`) so that all 11 generated triples are primitive :term:`Pythagorean triple` right triangles with integer :term:`inradius` :math:`r = n(m-n)` and semiperimeter :math:`s = m(m+n)`.
 

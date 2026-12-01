@@ -245,7 +245,7 @@ Folio 0304 (Page 10 of 11): Inverse Mapping from (a, b, c) to (U, V, W) (010)
 
 **Diplomatic Transcription — Folio 0304** (``0304.jpg``, Sheet 10 of 11):
 
-Uses Euclid II.12/II.13 to recover :math:`U = (b^2+c^2-a^2)/(2c), W = (a^2+c^2-b^2)/(2c)`, and :math:`V = 2K/c`.
+Uses :ref:`Euclid II.12 <euclid:ii.12>` / :ref:`II.13 <euclid:ii.13>` to recover :math:`U = (b^2+c^2-a^2)/(2c), W = (a^2+c^2-b^2)/(2c)`, and :math:`V = 2K/c`.
 
 .. math::
 

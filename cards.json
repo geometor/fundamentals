@@ -420,7 +420,7 @@
       "title": "Changelog",
       "url": "https://geometor.github.io/fundamentals/changelog.html",
       "kicker": "GEOMETOR • fundamentals",
-      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image_alt": "Changelog"
@@ -4319,7 +4319,7 @@
       "subtitle": "55 Elementary Constructions & Axiomatic Primers (F.1–F.55)",
       "kicker": "GEOMETOR • fundamentals",
       "hero_kicker": "3-Track Book Codex · F.1–F.55 · 353 Manuscript Folios",
-      "description": "Explore all 55 foundational topics organized across three synchronized tracks: Synthesis (formal enunciations, constructive signatures.",
+      "description": "Explore all 55 foundational topics organized across three synchronized tracks: Synthesis (formal enunciations, constructive signatures, and interactive SVGs), Folios (archival notebook scans), and executable SymPy Code.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/f-01.svg",
