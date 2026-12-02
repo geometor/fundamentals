@@ -1264,7 +1264,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/fundamentals/sources/",
       "kicker": "GEOMETOR • fundamentals",
-      "description_source": "empty",
+      "description": "This codex organizes Fundamentals of Constructive Geometry into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -1288,7 +1289,6 @@
         "year_sort": 2026,
         "year_display": "2026",
         "era": "Primary Archive",
-        "site_url": "https://geometor.github.io/fundamentals/",
         "languages": [
           "English"
         ]
