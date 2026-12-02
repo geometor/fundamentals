@@ -3,7 +3,6 @@
 :year: 2026
 :era: Primary Archive
 :languages: English
-:site_url: https://geometor.github.io/fundamentals/
 :excerpt: 353 primary notebook JPG scans and construction spreadsheets.
 :description: 353 primary notebook JPG scans and construction spreadsheets.
 :citation_key: seelig_archive_notebooks
