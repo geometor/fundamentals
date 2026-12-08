@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0202–0206``, 5 scanned manuscript pages in ``resources/seelig/28_incenter``)
-   * - **Euclid's Elements**
-     - :ref:`IV.4`, :ref:`VI.3` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(7)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Incircle-Incenter``, ``General Reference``, ``5-6-7 A,B,C`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0202–0206``, 5 scanned manuscript pages in ``resources/seelig/28_incenter``)
+
+   **Euclid's Elements**
+      :ref:`IV.4`, :ref:`VI.3` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(7)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Incircle-Incenter``, ``General Reference``, ``5-6-7 A,B,C`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

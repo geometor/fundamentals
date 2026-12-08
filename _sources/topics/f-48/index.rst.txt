@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0306–0314``, 9 scanned manuscript pages in ``resources/seelig/48_verisimilitude``)
-   * - **Euclid's Elements**
-     - :ref:`IV.4`, :ref:`VI.4` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.5`, :ref:`G.8`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(55)`, :ref:`X(56)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Centers of Similitude``, ``Incircle-Incenter``, ``Stewart's Theorem`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0306–0314``, 9 scanned manuscript pages in ``resources/seelig/48_verisimilitude``)
+
+   **Euclid's Elements**
+      :ref:`IV.4`, :ref:`VI.4` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.5`, :ref:`G.8`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(55)`, :ref:`X(56)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Centers of Similitude``, ``Incircle-Incenter``, ``Stewart's Theorem`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

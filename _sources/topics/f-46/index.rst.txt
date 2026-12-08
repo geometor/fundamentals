@@ -55,19 +55,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0293–0294``, 2 scanned manuscript pages in ``resources/seelig/46_stewarts-theorem``)
-   * - **Euclid's Elements**
-     - :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`, :ref:`G.11`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(2)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Stewart's Theorem``, ``Ceva & Menelaus``, ``Centroid`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0293–0294``, 2 scanned manuscript pages in ``resources/seelig/46_stewarts-theorem``)
+
+   **Euclid's Elements**
+      :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`, :ref:`G.11`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(2)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Stewart's Theorem``, ``Ceva & Menelaus``, ``Centroid`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

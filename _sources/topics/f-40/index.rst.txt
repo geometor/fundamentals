@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0239–0256``, 18 scanned manuscript pages in ``resources/seelig/40_polygons``)
-   * - **Euclid's Elements**
-     - :ref:`IV.11`, :ref:`IV.15`, :ref:`IV.16`, :ref:`XIII.9`, :ref:`XIII.10` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.9`, :ref:`G.10`
-   * - **Encyclopedia of Triangle Centers**
-     - General projective / metric locus (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Polygon Table``, ``Golden Triangle`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0239–0256``, 18 scanned manuscript pages in ``resources/seelig/40_polygons``)
+
+   **Euclid's Elements**
+      :ref:`IV.11`, :ref:`IV.15`, :ref:`IV.16`, :ref:`XIII.9`, :ref:`XIII.10` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.9`, :ref:`G.10`
+
+   **Encyclopedia of Triangle Centers**
+      General projective / metric locus (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Polygon Table``, ``Golden Triangle`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Computational Workbook Verification
 -----------------------------------

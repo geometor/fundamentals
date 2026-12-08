@@ -53,19 +53,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0128–0129``, 2 scanned manuscript pages in ``resources/seelig/21_fermat-point``)
-   * - **Euclid's Elements**
-     - :ref:`I.1`, :ref:`III.21`, :ref:`III.22` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.1`, :ref:`G.3`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(13)`, :ref:`X(14)`, :ref:`X(15)`, :ref:`X(16)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``General Reference``, ``Barycentric`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0128–0129``, 2 scanned manuscript pages in ``resources/seelig/21_fermat-point``)
+
+   **Euclid's Elements**
+      :ref:`I.1`, :ref:`III.21`, :ref:`III.22` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.1`, :ref:`G.3`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(13)`, :ref:`X(14)`, :ref:`X(15)`, :ref:`X(16)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``General Reference``, ``Barycentric`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

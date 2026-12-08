@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0267–0270``, 4 scanned manuscript pages in ``resources/seelig/42_pythagorean-triples``)
-   * - **Euclid's Elements**
-     - :ref:`I.47`, :ref:`VI.8` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.4`, :ref:`G.11`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(4)`, :ref:`X(7)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Pythagorean Triples``, ``Right Triangle``, ``Altitudes`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0267–0270``, 4 scanned manuscript pages in ``resources/seelig/42_pythagorean-triples``)
+
+   **Euclid's Elements**
+      :ref:`I.47`, :ref:`VI.8` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.4`, :ref:`G.11`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(4)`, :ref:`X(7)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Pythagorean Triples``, ``Right Triangle``, ``Altitudes`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

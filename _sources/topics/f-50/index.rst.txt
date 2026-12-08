@@ -56,19 +56,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0318–0321``, 4 scanned manuscript pages in ``resources/seelig/50_altitudes``)
-   * - **Euclid's Elements**
-     - :ref:`I.12`, :ref:`I.47`, :ref:`VI.8` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.4`, :ref:`G.11`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Altitudes``, ``Orthocenter``, ``Right Triangle`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0318–0321``, 4 scanned manuscript pages in ``resources/seelig/50_altitudes``)
+
+   **Euclid's Elements**
+      :ref:`I.12`, :ref:`I.47`, :ref:`VI.8` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.4`, :ref:`G.11`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Altitudes``, ``Orthocenter``, ``Right Triangle`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Computational Workbook Verification
 -----------------------------------

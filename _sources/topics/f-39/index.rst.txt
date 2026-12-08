@@ -56,19 +56,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0238–0238``, 1 scanned manuscript page in ``resources/seelig/39_pole-polar``)
-   * - **Euclid's Elements**
-     - :ref:`VI.2`, :ref:`VI.3` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.5`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(2)`, :ref:`X(3)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Pole & Polar``, ``Harmonic Conjugates`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0238–0238``, 1 scanned manuscript page in ``resources/seelig/39_pole-polar``)
+
+   **Euclid's Elements**
+      :ref:`VI.2`, :ref:`VI.3` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.5`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(2)`, :ref:`X(3)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Pole & Polar``, ``Harmonic Conjugates`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

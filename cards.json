@@ -1351,6 +1351,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0001.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0001_thumb_6a725ad53f.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0001_hero_697e6472f4.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.1 Albert’s Parabola — Folios"
     },
     "topics/f-01/index": {
@@ -1405,6 +1411,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0003.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0003_thumb_e7a035cb6a.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0003_hero_3f688c5dba.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.2 Bilinear Transformations — Folios"
     },
     "topics/f-02/index": {
@@ -1459,6 +1471,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0011.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0011_thumb_43be43f60c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0011_hero_ac18bd539f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.3 Biquadratic Forms in Heron’s Formula — Folios"
     },
     "topics/f-03/index": {
@@ -1513,6 +1531,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0020.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0020_thumb_4ce08fed45.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0020_hero_962f79b671.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.4 Carnot’s Theorem — Folios"
     },
     "topics/f-04/index": {
@@ -1567,6 +1591,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0021.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0021_thumb_75f1d7389a.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0021_hero_784dad5f8f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.5 Centers of Similitude — Folios"
     },
     "topics/f-05/index": {
@@ -1621,6 +1651,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0022.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0022_thumb_a20977c401.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0022_hero_046f376035.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.6 Centroid — Folios"
     },
     "topics/f-06/index": {
@@ -1674,6 +1710,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0024.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0024_thumb_7632273634.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0024_hero_ec88ea17eb.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.7 Ceva and Menelaus — Folios"
     },
     "topics/f-07/index": {
@@ -1729,6 +1771,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0050.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0050_thumb_772a6e65ed.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0050_hero_cb5822db18.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.8 Chord Intersection — Folios"
     },
     "topics/f-08/index": {
@@ -1783,6 +1831,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0054.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0054_thumb_a8e6b96d19.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0054_hero_429e82965b.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.9 Circle Equations — Folios"
     },
     "topics/f-09/index": {
@@ -1837,6 +1891,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0062.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0062_thumb_0b71a6bdb1.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0062_hero_4964e7d736.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.10 Circles and Geometric Mean — Folios"
     },
     "topics/f-10/index": {
@@ -1891,6 +1951,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0066.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0066_thumb_2eeae17330.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0066_hero_7cd50e79e2.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.11 Circumcenter — Folios"
     },
     "topics/f-11/index": {
@@ -1944,6 +2010,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0072.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0072_thumb_e9447789ad.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0072_hero_981165fdd4.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.12 Coaxial Circles — Folios"
     },
     "topics/f-12/index": {
@@ -1998,6 +2070,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0084.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0084_thumb_849ad764f2.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0084_hero_b167811fa7.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.13 Compare Triangles in Circles — Folios"
     },
     "topics/f-13/index": {
@@ -2052,6 +2130,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0092.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0092_thumb_97e13b729c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0092_hero_94e5f589e4.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.14 Conway Notation — Folios"
     },
     "topics/f-14/index": {
@@ -2106,6 +2190,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0098.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0098_thumb_ffdfbc693c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0098_hero_cc12bddce2.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.15 Cyclic Quadrilateral — Folios"
     },
     "topics/f-15/index": {
@@ -2160,6 +2250,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0114.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0114_thumb_da2e219805.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0114_hero_71543d1c36.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.16 d’Alembert’s Theorem — Folios"
     },
     "topics/f-16/index": {
@@ -2214,6 +2310,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0118.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0118_thumb_6ec519ebde.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0118_hero_a9259352d6.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.17 Ellipse — Folios"
     },
     "topics/f-17/index": {
@@ -2268,6 +2370,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0122.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0122_thumb_16472d2f9f.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0122_hero_36ad10728d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.18 Equilateral Triangle — Folios"
     },
     "topics/f-18/index": {
@@ -2322,6 +2430,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0125.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0125_thumb_38f69daaee.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0125_hero_cbc61ef5c2.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.19 Equal Incircles Theorem — Folios"
     },
     "topics/f-19/index": {
@@ -2375,6 +2489,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0127.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0127_thumb_c307f3db13.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0127_hero_04b2dde6c5.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.20 Extangent — Folios"
     },
     "topics/f-20/index": {
@@ -2429,6 +2549,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0128.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0128_thumb_f556d3df19.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0128_hero_d1d8a86c4f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.21 Fermat Point — Folios"
     },
     "topics/f-21/index": {
@@ -2483,6 +2609,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0130.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0130_thumb_d74b557737.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0130_hero_18b3b114ed.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.22 Functions — Folios"
     },
     "topics/f-22/index": {
@@ -2537,6 +2669,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0132.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0132_thumb_825bc8a419.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0132_hero_188342bcac.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.23 Golden Triangles — Folios"
     },
     "topics/f-23/index": {
@@ -2591,6 +2729,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0135.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0135_thumb_c19ab0d80e.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0135_hero_6b06eb61f8.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.24 Gothic Arch — Folios"
     },
     "topics/f-24/index": {
@@ -2645,6 +2789,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0140.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0140_thumb_fc50c104bf.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0140_hero_eb8e24510e.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.25 Harmonic Conjugates — Folios"
     },
     "topics/f-25/index": {
@@ -2699,6 +2849,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0168.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0168_thumb_f780876ba6.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0168_hero_59c271a4e9.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.26 Harmonic Conjugate Inversion — Folios"
     },
     "topics/f-26/index": {
@@ -2753,6 +2909,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0183.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0183_thumb_9d4f89c870.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0183_hero_edbeeb139c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.27 Harmonic Mean — Folios"
     },
     "topics/f-27/index": {
@@ -2807,6 +2969,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0202.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0202_thumb_b0b0b1f4b0.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0202_hero_ad11efa61c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.28 Incenter — Folios"
     },
     "topics/f-28/index": {
@@ -2861,6 +3029,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0207.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0207_thumb_4a43ed937e.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0207_hero_22e1c64171.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.29 Inradius — Folios"
     },
     "topics/f-29/index": {
@@ -2915,6 +3089,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0210.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0210_thumb_49abd20289.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0210_hero_5f2c2c1626.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.30 Isosceles Triangles — Folios"
     },
     "topics/f-30/index": {
@@ -2970,6 +3150,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0215.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0215_thumb_3f507a7fb9.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0215_hero_82bb5f950b.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.31 Logic Tests — Folios"
     },
     "topics/f-31/index": {
@@ -3024,6 +3210,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0221.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0221_thumb_9a335a0a90.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0221_hero_f3f8da6a89.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.32 Markowski’s Theorem — Folios"
     },
     "topics/f-32/index": {
@@ -3079,6 +3271,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0223.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0223_thumb_0fb5a2cb19.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0223_hero_c098a7b241.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.33 Euclidean (m, n) Generators — Folios"
     },
     "topics/f-33/index": {
@@ -3133,6 +3331,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0224.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0224_thumb_166c730a50.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0224_hero_436bc2be17.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.34 Nine-Point Circle — Folios"
     },
     "topics/f-34/index": {
@@ -3187,6 +3391,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0225.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0225_thumb_df2e1b37b4.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0225_hero_bf81ffd95d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.35 Obtuse and Acute Triangles — Folios"
     },
     "topics/f-35/index": {
@@ -3243,6 +3453,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0232.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0232_thumb_3ce3a7f4a6.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0232_hero_f40967b13f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.36 Orthic Triangle — Folios"
     },
     "topics/f-36/index": {
@@ -3297,6 +3513,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0233.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0233_thumb_07db9ad17c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0233_hero_743f02f1a0.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.37 Euler’s Inradius Parabola — Folios"
     },
     "topics/f-37/index": {
@@ -3351,6 +3573,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0236.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0236_thumb_72c04dd011.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0236_hero_29e615706c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.38 Pedal Triangles — Folios"
     },
     "topics/f-38/index": {
@@ -3405,6 +3633,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0238.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0238_thumb_d9963a1dc1.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0238_hero_39effb1d4a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.39 Pole and Polar with Respect to a Triangle — Folios"
     },
     "topics/f-39/index": {
@@ -3459,6 +3693,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0239.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0239_thumb_b3525f2fc7.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0239_hero_f099164e93.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.40 Regular Polygons and Nested Radicals — Folios"
     },
     "topics/f-40/index": {
@@ -3515,6 +3755,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0257.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0257_thumb_0c5e12d642.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0257_hero_f5991c1be2.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.41 Geometric Problems and Extremal Loci — Folios"
     },
     "topics/f-41/index": {
@@ -3570,6 +3816,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0267.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0267_thumb_9f25a16ff4.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0267_hero_3db74aecce.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.42 Altitude of a Pythagorean Triple Triangle — Folios"
     },
     "topics/f-42/index": {
@@ -3625,6 +3877,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0271.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0271_thumb_b50bb637fc.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0271_hero_4d9966a286.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.43 Radical Axes and Radical Center — Folios"
     },
     "topics/f-43/index": {
@@ -3680,6 +3938,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0282.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0282_thumb_e38e799e5d.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0282_hero_d33f6b7be0.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.44 Homothetic Ratios and Crossed Diagonals — Folios"
     },
     "topics/f-44/index": {
@@ -3734,6 +3998,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0287.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0287_thumb_2955ab27e2.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0287_hero_98dda6756c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.45 Squares, Subdivided Lattices, and the Japanese Theorem — Folios"
     },
     "topics/f-45/index": {
@@ -3789,6 +4059,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0293.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0293_thumb_71b00c9ff5.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 621,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0293_hero_69a3eb04dc.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1242,
       "image_alt": "F.46 Stewart’s Theorem — Folios"
     },
     "topics/f-46/index": {
@@ -3843,6 +4119,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0295.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0295_thumb_cf24d2bcea.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0295_hero_39a20a2d4a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.47 The UVW Coordinate Triangle — Folios"
     },
     "topics/f-47/index": {
@@ -3897,6 +4179,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0306.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0306_thumb_fccb04d41f.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0306_hero_19fcd46aba.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.48 Verisimilitude, Corner Subtriangles, and Excircle Homothety — Folios"
     },
     "topics/f-48/index": {
@@ -3952,6 +4240,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0315.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0315_thumb_58be39e0d2.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0315_hero_d4cd99fab0.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.49 Vesica Piscis and Acute-Obtuse Probability — Folios"
     },
     "topics/f-49/index": {
@@ -4008,6 +4302,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0318.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0318_thumb_c426fa7d1b.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0318_hero_9b63b3c09b.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.50 Altitudes, Mitchell’s Reciprocal Heron Formula, and the Symphonic Theorem — Folios"
     },
     "topics/f-50/index": {
@@ -4062,6 +4362,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0322.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0322_thumb_d8c47a17ef.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0322_hero_d544c5f376.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.51 Apollonian Circles and the Problem of Apollonius — Folios"
     },
     "topics/f-51/index": {
@@ -4117,6 +4423,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0331.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0331_thumb_84372853f8.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0331_hero_f492168778.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.52 Homogeneous Barycentric Coordinates — Folios"
     },
     "topics/f-52/index": {
@@ -4171,6 +4483,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0346.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0346_thumb_4bd4ff6884.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0346_hero_6f795591ab.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.53 Geometric Half-Angle Trigonometry — Folios"
     },
     "topics/f-53/index": {
@@ -4225,6 +4543,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0347.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0347_thumb_3aee90a17c.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0347_hero_06791d045c.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.54 HP-35s Triangle Program and Coordinate Scripts — Folios"
     },
     "topics/f-54/index": {
@@ -4279,6 +4603,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/0349.jpg",
+      "image_thumb": "https://geometor.github.io/fundamentals/_thumbs/0349_thumb_b1605bba64.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 660,
+      "image_hero": "https://geometor.github.io/fundamentals/_thumbs/0349_hero_2aabfe2192.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1321,
       "image_alt": "F.55 Compass Constructions and Angle-to-Side Triangle Reconstruction — Folios"
     },
     "topics/f-55/index": {
@@ -4324,6 +4654,7 @@
       "emblem": "https://geometor.github.io/fundamentals/_static/medallion.svg",
       "image": "https://geometor.github.io/fundamentals/_images/f-01.svg",
       "image_alt": "Fundamentals of Constructive Geometry",
+      "media_style": "vector",
       "facets": {
         "author": "Paul Seelig & phi ARCHITECT",
         "year": "2026",

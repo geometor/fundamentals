@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0183–0201``, 19 scanned manuscript pages in ``resources/seelig/27_harmonic-mean``)
-   * - **Euclid's Elements**
-     - :ref:`VI.3`, :ref:`VI.8`, :ref:`VI.13` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **Encyclopedia of Triangle Centers**
-     - General projective / metric locus (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Harmonic Conjugates``, ``HC Tables`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0183–0201``, 19 scanned manuscript pages in ``resources/seelig/27_harmonic-mean``)
+
+   **Euclid's Elements**
+      :ref:`VI.3`, :ref:`VI.8`, :ref:`VI.13` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`, :ref:`G.5`
+
+   **Encyclopedia of Triangle Centers**
+      General projective / metric locus (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Harmonic Conjugates``, ``HC Tables`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------
