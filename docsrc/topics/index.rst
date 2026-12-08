@@ -12,6 +12,7 @@
 :kicker: 3-Track Book Codex · F.1–F.55 · 353 Manuscript Folios
 :description: Explore all 55 foundational topics organized across three synchronized tracks: Synthesis (formal enunciations, constructive signatures, and interactive SVGs), Folios (archival notebook scans), and executable SymPy Code.
 :card_image: topics/f-01/f-01.svg
+:media_style: vector
 
 .. _topics:
 

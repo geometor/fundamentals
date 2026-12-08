@@ -56,19 +56,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0098–0113``, 16 scanned manuscript pages in ``resources/seelig/15_cyclic-quadrilateral``)
-   * - **Euclid's Elements**
-     - :ref:`III.21`, :ref:`III.22`, :ref:`IV.11` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`
-   * - **Encyclopedia of Triangle Centers**
-     - General projective / metric locus (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Cyclic Quad``, ``Chord Intersection`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0098–0113``, 16 scanned manuscript pages in ``resources/seelig/15_cyclic-quadrilateral``)
+
+   **Euclid's Elements**
+      :ref:`III.21`, :ref:`III.22`, :ref:`IV.11` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`
+
+   **Encyclopedia of Triangle Centers**
+      General projective / metric locus (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Cyclic Quad``, ``Chord Intersection`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

@@ -58,19 +58,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0024–0049``, 26 scanned manuscript pages in ``resources/seelig/07_ceva-and-menelaus``)
-   * - **Euclid's Elements**
-     - :ref:`VI.2` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(2)`, :ref:`X(7)`, :ref:`X(8)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Ceva & Menelaus``, ``Ceva``, ``Menelaus``, ``Ceva Compare``, ``6-9-13 Cevian`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0024–0049``, 26 scanned manuscript pages in ``resources/seelig/07_ceva-and-menelaus``)
+
+   **Euclid's Elements**
+      :ref:`VI.2` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`, :ref:`G.5`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(2)`, :ref:`X(7)`, :ref:`X(8)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Ceva & Menelaus``, ``Ceva``, ``Menelaus``, ``Ceva Compare``, ``6-9-13 Cevian`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Computational Workbook Verification
 -----------------------------------

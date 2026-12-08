@@ -56,19 +56,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0236–0237``, 2 scanned manuscript pages in ``resources/seelig/38_pedal-triangles``)
-   * - **Euclid's Elements**
-     - :ref:`I.12`, :ref:`I.47` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.4`, :ref:`G.11`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Pedal Triangle``, ``Orthic Triangle`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0236–0237``, 2 scanned manuscript pages in ``resources/seelig/38_pedal-triangles``)
+
+   **Euclid's Elements**
+      :ref:`I.12`, :ref:`I.47` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.4`, :ref:`G.11`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Pedal Triangle``, ``Orthic Triangle`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Computational Workbook Verification
 -----------------------------------

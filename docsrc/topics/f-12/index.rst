@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0072–0083``, 12 scanned manuscript pages in ``resources/seelig/12_coaxial-circles``)
-   * - **Euclid's Elements**
-     - :ref:`III.35`, :ref:`III.36` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`
-   * - **Encyclopedia of Triangle Centers**
-     - General projective / metric locus (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Coaxial Circles``, ``Coaxal Circle Table``, ``Apollonian Circles``, ``Radical Axes`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0072–0083``, 12 scanned manuscript pages in ``resources/seelig/12_coaxial-circles``)
+
+   **Euclid's Elements**
+      :ref:`III.35`, :ref:`III.36` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`
+
+   **Encyclopedia of Triangle Centers**
+      General projective / metric locus (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Coaxial Circles``, ``Coaxal Circle Table``, ``Apollonian Circles``, ``Radical Axes`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

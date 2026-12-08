@@ -52,19 +52,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0122–0124``, 3 scanned manuscript pages in ``resources/seelig/18_equilateral-triangle``)
-   * - **Euclid's Elements**
-     - :ref:`I.1`, :ref:`IV.2`, :ref:`IV.3` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.1`, :ref:`G.2`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``General Reference``, ``Polygon Table`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0122–0124``, 3 scanned manuscript pages in ``resources/seelig/18_equilateral-triangle``)
+
+   **Euclid's Elements**
+      :ref:`I.1`, :ref:`IV.2`, :ref:`IV.3` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.1`, :ref:`G.2`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``General Reference``, ``Polygon Table`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

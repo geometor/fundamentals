@@ -50,19 +50,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0062–0065``, 4 scanned manuscript pages in ``resources/seelig/10_circles-and-geometric-mean``)
-   * - **Euclid's Elements**
-     - :ref:`II.14`, :ref:`III.31`, :ref:`VI.8`, :ref:`VI.13` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`, :ref:`G.4`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(5)`, :ref:`X(6)`, :ref:`X(7)`, :ref:`X(8)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``General Reference``, ``Harmonic Conjugates`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0062–0065``, 4 scanned manuscript pages in ``resources/seelig/10_circles-and-geometric-mean``)
+
+   **Euclid's Elements**
+      :ref:`II.14`, :ref:`III.31`, :ref:`VI.8`, :ref:`VI.13` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`, :ref:`G.4`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(5)`, :ref:`X(6)`, :ref:`X(7)`, :ref:`X(8)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``General Reference``, ``Harmonic Conjugates`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

@@ -54,19 +54,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0011–0019``, 9 scanned manuscript pages in ``resources/seelig/03_biquadratic-forms-in-herons-formula``)
-   * - **Euclid's Elements**
-     - :ref:`I.47`, :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.1`, :ref:`G.3`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``General Reference``, ``5-6-7 A,B,C``, ``Biquadratic Heron``, ``Circumcircle Solver`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0011–0019``, 9 scanned manuscript pages in ``resources/seelig/03_biquadratic-forms-in-herons-formula``)
+
+   **Euclid's Elements**
+      :ref:`I.47`, :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.1`, :ref:`G.3`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(3)`, :ref:`X(4)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``General Reference``, ``5-6-7 A,B,C``, ``Biquadratic Heron``, ``Circumcircle Solver`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

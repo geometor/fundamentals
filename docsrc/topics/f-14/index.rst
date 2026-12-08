@@ -53,19 +53,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0092–0097``, 6 scanned manuscript pages in ``resources/seelig/14_conway-notation``)
-   * - **Euclid's Elements**
-     - :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.3`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(6)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``General Reference``, ``Conway's Conversions``, ``5-6-7 A,B,C``, ``Barycentric`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0092–0097``, 6 scanned manuscript pages in ``resources/seelig/14_conway-notation``)
+
+   **Euclid's Elements**
+      :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.3`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(6)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``General Reference``, ``Conway's Conversions``, ``5-6-7 A,B,C``, ``Barycentric`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

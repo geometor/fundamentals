@@ -55,19 +55,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0331–0345``, 15 scanned manuscript pages in ``resources/seelig/52_homogeneous-barycentric-coordinates``)
-   * - **Euclid's Elements**
-     - :ref:`IV.4`, :ref:`IV.5`, :ref:`VI.1` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.7`, :ref:`G.8`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(1)`, :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(5)`, :ref:`X(6)`, :ref:`X(7)`, :ref:`X(8)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``Barycentric``, ``Barycentric (2)``, ``9-Point Circle``, ``5-6-7 A,B,C`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0331–0345``, 15 scanned manuscript pages in ``resources/seelig/52_homogeneous-barycentric-coordinates``)
+
+   **Euclid's Elements**
+      :ref:`IV.4`, :ref:`IV.5`, :ref:`VI.1` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.7`, :ref:`G.8`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(1)`, :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(5)`, :ref:`X(6)`, :ref:`X(7)`, :ref:`X(8)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``Barycentric``, ``Barycentric (2)``, ``9-Point Circle``, ``5-6-7 A,B,C`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Constructive Dependency Graph
 -----------------------------

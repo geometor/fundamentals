@@ -56,19 +56,22 @@ Key Algebraic Identities
 Cross-Repository Canon & Archival Provenance
 --------------------------------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Seelig Archive Folios**
-     - :doc:`folios` (Folios ``0224–0224``, 1 scanned manuscript page in ``resources/seelig/34_nine-point-circle``)
-   * - **Euclid's Elements**
-     - :ref:`IV.5` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements (G-Index)**
-     - :ref:`G.7`
-   * - **Encyclopedia of Triangle Centers**
-     - :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(5)` (:cite:`Kimberling1998`)
-   * - **Seelig Spreadsheets**
-     - ``9-Point Circle``, ``Euler Line``, ``Orthocenter`` (:ref:`Spreadsheets <spreadsheets>`)
+   **Seelig Archive Folios**
+      :doc:`folios` (Folios ``0224–0224``, 1 scanned manuscript page in ``resources/seelig/34_nine-point-circle``)
+
+   **Euclid's Elements**
+      :ref:`IV.5` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements (G-Index)**
+      :ref:`G.7`
+
+   **Encyclopedia of Triangle Centers**
+      :ref:`X(2)`, :ref:`X(3)`, :ref:`X(4)`, :ref:`X(5)` (:cite:`Kimberling1998`)
+
+   **Seelig Spreadsheets**
+      ``9-Point Circle``, ``Euler Line``, ``Orthocenter`` (:ref:`Spreadsheets <spreadsheets>`)
 
 Computational Workbook Verification
 -----------------------------------
