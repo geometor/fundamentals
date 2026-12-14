@@ -4646,7 +4646,7 @@
       "type": "book",
       "title": "Fundamentals of Constructive Geometry",
       "url": "https://geometor.github.io/fundamentals/topics/",
-      "subtitle": "55 Elementary Constructions & Axiomatic Primers (F.1–F.55)",
+      "subtitle": "The Geometry Notebooks of Fred Seelig",
       "kicker": "GEOMETOR • fundamentals",
       "hero_kicker": "3-Track Book Codex · F.1–F.55 · 353 Manuscript Folios",
       "description": "Explore all 55 foundational topics organized across three synchronized tracks: Synthesis (formal enunciations, constructive signatures, and interactive SVGs), Folios (archival notebook scans), and executable SymPy Code.",
@@ -4656,7 +4656,7 @@
       "image_alt": "Fundamentals of Constructive Geometry",
       "media_style": "vector",
       "facets": {
-        "author": "Paul Seelig & phi ARCHITECT",
+        "author": "Fred W. Seelig & phi ARCHITECT",
         "year": "2026",
         "year_sort": 2026,
         "year_display": "2026"

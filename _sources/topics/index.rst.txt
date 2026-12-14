@@ -5,8 +5,8 @@
 :breadcrumb_title: Topics
 :layout: book
 :book_title: Fundamentals of Constructive Geometry
-:book_subtitle: 55 Elementary Constructions & Axiomatic Primers (F.1–F.55)
-:author: Paul Seelig & phi ARCHITECT
+:book_subtitle: The Geometry Notebooks of Fred Seelig
+:author: Fred W. Seelig & phi ARCHITECT
 :year: 2026
 :excerpt: 55 foundational geometric constructions across 353 manuscript folios synthesized into a synchronized 3-track Book Codex.
 :kicker: 3-Track Book Codex · F.1–F.55 · 353 Manuscript Folios
@@ -19,11 +19,11 @@
 Fundamentals of Constructive Geometry
 =====================================
 
-.. rubric:: 55 Elementary Constructions & Axiomatic Primers (F.1–F.55)
+.. rubric:: The Geometry Notebooks of Fred Seelig
 
 .. container:: title-page
 
-   | **Manuscript Author:** :person:`Paul Seelig <seelig>`
+   | **Manuscript Author:** :person:`Fred W. Seelig <seelig>`
    | **Formalization & Curation:** :person:`phi ARCHITECT <phi>`
    | **Archival Scope:** 353 manuscript folios (0001–0353) and 59 computational worksheets (*Triangles and Circles.ods*).
    | **Digital Edition:** Synchronized 3-track codex (*Synthesis · Folios · Code*) with calibrated interactive SVG figures.
